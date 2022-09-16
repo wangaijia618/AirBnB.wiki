@@ -1,6 +1,7 @@
-My Project: AirDnd
 
 Clone: AirBnb
+
+Project Name: AirDnd
 
 Features: Spots, Reviews
 
